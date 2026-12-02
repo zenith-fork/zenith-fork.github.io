@@ -102,6 +102,8 @@ The [tapered replacement bandsets](/products/bands-pro-latex-pack-10/) are a sep
 
 ## Questions worth asking before payment
 
+For fit questions, see [why hand-size labels are not enough](/blog/wooden-slingshot-fit-beyond-hand-size/). When you have a shortlist, use the [email inquiry guide](/blog/wooden-slingshot-email-inquiry-guide/) to confirm the exact piece and order details.
+
 When narrowing your shortlist, compare [what the listed price includes](/blog/comparing-handmade-wooden-slingshot-prices/) and [what the handle's side profile reveals](/blog/wooden-slingshot-handle-side-profile/). These checks help connect budget and grip preferences to the actual piece.
 
 Clarify whether you want an [available finished piece or a commissioned frame](/blog/ready-made-vs-custom-wooden-slingshot/). If you are choosing for both display and regular use, our [collection and use guide](/blog/wooden-slingshot-collection-vs-regular-use/) helps separate the priorities.
