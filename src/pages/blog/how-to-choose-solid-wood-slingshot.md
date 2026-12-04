@@ -102,6 +102,8 @@ The [tapered replacement bandsets](/products/bands-pro-latex-pack-10/) are a sep
 
 ## Questions worth asking before payment
 
+For ownership details, read [what a polished finish can tell you](/blog/polished-wooden-slingshot-finish-buying-guide/) and [how to organise a frame with spare bands](/blog/storing-wooden-slingshot-with-spare-bands/).
+
 If hardware affects your choice, clarify [solid-wood versus all-wood construction](/blog/solid-wood-vs-all-wood-slingshot/) and compare our [two Desert Ironwood listings](/blog/desert-ironwood-classic-vs-flying-tiger/) before enquiring.
 
 For fit questions, see [why hand-size labels are not enough](/blog/wooden-slingshot-fit-beyond-hand-size/). When you have a shortlist, use the [email inquiry guide](/blog/wooden-slingshot-email-inquiry-guide/) to confirm the exact piece and order details.
