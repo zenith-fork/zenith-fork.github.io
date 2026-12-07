@@ -102,6 +102,8 @@ The [tapered replacement bandsets](/products/bands-pro-latex-pack-10/) are a sep
 
 ## Questions worth asking before payment
 
+For a budget-led starting point, see our [listed wooden frames under USD 200](/blog/handmade-wooden-slingshots-under-200/). Then use the [shortlist guide](/blog/wooden-slingshot-comparison-shortlist/) to compare exact pieces without guessing missing details.
+
 For ownership details, read [what a polished finish can tell you](/blog/polished-wooden-slingshot-finish-buying-guide/) and [how to organise a frame with spare bands](/blog/storing-wooden-slingshot-with-spare-bands/).
 
 If hardware affects your choice, clarify [solid-wood versus all-wood construction](/blog/solid-wood-vs-all-wood-slingshot/) and compare our [two Desert Ironwood listings](/blog/desert-ironwood-classic-vs-flying-tiger/) before enquiring.
