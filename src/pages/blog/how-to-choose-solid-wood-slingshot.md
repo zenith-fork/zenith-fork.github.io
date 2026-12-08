@@ -102,6 +102,8 @@ The [tapered replacement bandsets](/products/bands-pro-latex-pack-10/) are a sep
 
 ## Questions worth asking before payment
 
+If product names are unclear, read [wooden catapult and slingshot terminology](/blog/wooden-catapult-vs-slingshot-terminology/). For extra supplies, compare [replacement band packs and tying tape rolls](/blog/replacement-slingshot-band-pack-vs-tying-roll/) by purpose and sale unit.
+
 For a budget-led starting point, see our [listed wooden frames under USD 200](/blog/handmade-wooden-slingshots-under-200/). Then use the [shortlist guide](/blog/wooden-slingshot-comparison-shortlist/) to compare exact pieces without guessing missing details.
 
 For ownership details, read [what a polished finish can tell you](/blog/polished-wooden-slingshot-finish-buying-guide/) and [how to organise a frame with spare bands](/blog/storing-wooden-slingshot-with-spare-bands/).
